@@ -1,0 +1,12 @@
+meta:
+  environment: node
+  toolchain:
+    name: npm
+    version: 18
+
+run:
+  scriptName: server.js
+  # или используйте command: npm start, scriptName и command взаимоисключающие
+
+# Если нужно сохранять данные (чат в вашем проекте хранится на клиенте, но на всякий случай)
+# persistenceMount: /data
